@@ -12,6 +12,7 @@ selected = 已選取
 tooltip_refresh = 重新整理目前目錄
 tooltip_newfolder = 建立新資料夾
 tooltip_newfile = 建立新檔案
+tooltip_open_terminal = 在終端機中開啟
 tooltip_favorites_add = 將目前目錄加入我的最愛
 tooltip_favorites_remove = 從我的最愛移除目前目錄
 tooltip_nav_up = 前往上層目錄

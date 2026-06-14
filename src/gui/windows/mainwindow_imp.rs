@@ -355,6 +355,25 @@ impl MainWindow {
         }
     }
 
+    pub fn open_in_terminal(&self, path: &Path) {
+        use std::process::Command;
+
+        // Windows Terminal needs explicit '-d' for working directory
+        if Command::new("wt")
+            .args(["-d", &path.to_string_lossy()])
+            .spawn()
+            .is_ok()
+        {
+            return;
+        }
+
+        if Command::new("powershell").current_dir(path).spawn().is_ok() {
+            return;
+        }
+
+        let _ = Command::new("cmd").args(["/k"]).current_dir(path).spawn();
+    }
+
     pub fn add_favorite(&mut self) {
         if self.current_nav().is_root() {
             return;
@@ -789,6 +808,14 @@ impl MainWindow {
                 .unwrap_or(false)
             {
                 self.create_new_file();
+            }
+            if tabbar_action
+                .as_ref()
+                .map(|t| t.open_in_terminal)
+                .unwrap_or(false)
+            {
+                let path = self.current_nav().current.clone();
+                self.open_in_terminal(&path);
             }
             if tabbar_action
                 .as_ref()

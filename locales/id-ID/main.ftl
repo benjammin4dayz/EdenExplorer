@@ -12,6 +12,7 @@ selected = Dipilih
 tooltip_refresh = Muat ulang direktori saat ini
 tooltip_newfolder = Buat folder baru
 tooltip_newfile = Buat file baru
+tooltip_open_terminal = Buka di Terminal
 tooltip_favorites_add = Tambahkan direktori saat ini ke favorit
 tooltip_favorites_remove = Hapus direktori saat ini dari favorit
 tooltip_nav_up = Navigasi ke direktori induk

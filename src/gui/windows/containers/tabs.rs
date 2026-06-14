@@ -572,6 +572,21 @@ fn toolbar_buttons(
         action.create_file = true;
     }
 
+    let can_open_terminal = !is_root;
+    ui.add_enabled_ui(can_open_terminal, |ui| {
+        if clickable_icon(ui, regular::TERMINAL_WINDOW, palette.primary)
+            .on_hover_text(
+                egui::RichText::new(i18n.tr("tooltip_open_terminal"))
+                    .size(palette.tooltip_text_size)
+                    .color(palette.tooltip_text_color),
+            )
+            .on_hover_cursor(egui::CursorIcon::PointingHand)
+            .clicked()
+        {
+            action.open_in_terminal = true;
+        }
+    });
+
     let star_icon = if is_favorited {
         fill::STAR
     } else {
@@ -678,6 +693,9 @@ pub fn draw_tabbar(
         }
         if toolbar_action.create_file {
             action.create_file = true;
+        }
+        if toolbar_action.open_in_terminal {
+            action.open_in_terminal = true;
         }
         if toolbar_action.add_favorite {
             action.add_favorite = true;

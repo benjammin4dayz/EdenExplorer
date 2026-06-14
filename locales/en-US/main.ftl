@@ -12,6 +12,7 @@ selected = Selected
 tooltip_refresh = Refresh current directory
 tooltip_newfolder = Create new folder
 tooltip_newfile = Create new file
+tooltip_open_terminal = Open in Terminal
 tooltip_favorites_add = Add current directory to favorites
 tooltip_favorites_remove = Remove current directory from favorites
 tooltip_nav_up = Navigate to parent directory

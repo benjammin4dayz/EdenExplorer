@@ -12,6 +12,7 @@ selected = 已选择
 tooltip_refresh = 刷新当前目录
 tooltip_newfolder = 创建新文件夹
 tooltip_newfile = 创建新文件
+tooltip_open_terminal = 在终端中打开
 tooltip_favorites_add = 将当前目录添加到收藏夹
 tooltip_favorites_remove = 从收藏夹中移除当前目录
 tooltip_nav_up = 导航到上级目录

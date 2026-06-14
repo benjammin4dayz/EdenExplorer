@@ -56,6 +56,7 @@ pub struct TabbarAction {
     pub nav: Option<TabbarNavAction>,
     pub create_folder: bool,
     pub create_file: bool,
+    pub open_in_terminal: bool,
     pub add_favorite: bool,
     pub remove_favorite: bool,
     pub nav_to: Option<PathBuf>,

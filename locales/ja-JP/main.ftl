@@ -12,6 +12,7 @@ selected = 選択済み
 tooltip_refresh = 現在のディレクトリを更新
 tooltip_newfolder = 新しいフォルダーを作成
 tooltip_newfile = 新しいファイルを作成
+tooltip_open_terminal = ターミナルで開く
 tooltip_favorites_add = 現在のディレクトリをお気に入りに追加
 tooltip_favorites_remove = 現在のディレクトリをお気に入りから削除
 tooltip_nav_up = 親ディレクトリへ移動
